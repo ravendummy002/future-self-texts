@@ -12,7 +12,7 @@ One text from the author's future self: future me here. Stop the 2 AM snacks, de
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (167 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (166 characters, one line, deterministic).
 
 ---
 
